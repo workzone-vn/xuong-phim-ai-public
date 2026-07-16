@@ -1,0 +1,1234 @@
+{
+  "id": "wz_tiktok_941",
+  "captions": [
+    {
+      "t": [
+        0,
+        3
+      ],
+      "text": "AI đang bị chính người tạo ra nó vạch trần. Mark",
+      "words": [
+        {
+          "t": [
+            0,
+            0.28
+          ],
+          "text": "AI"
+        },
+        {
+          "t": [
+            0.28,
+            0.48
+          ],
+          "text": "đang"
+        },
+        {
+          "t": [
+            0.48,
+            0.6
+          ],
+          "text": "bị"
+        },
+        {
+          "t": [
+            0.6,
+            0.82
+          ],
+          "text": "chính"
+        },
+        {
+          "t": [
+            0.82,
+            1.08
+          ],
+          "text": "người"
+        },
+        {
+          "t": [
+            1.08,
+            1.32
+          ],
+          "text": "tạo"
+        },
+        {
+          "t": [
+            1.32,
+            1.48
+          ],
+          "text": "ra"
+        },
+        {
+          "t": [
+            1.48,
+            1.66
+          ],
+          "text": "nó"
+        },
+        {
+          "t": [
+            1.66,
+            1.86
+          ],
+          "text": "vạch"
+        },
+        {
+          "t": [
+            1.86,
+            2.66
+          ],
+          "text": "trần."
+        },
+        {
+          "t": [
+            2.66,
+            3
+          ],
+          "text": "Mark"
+        }
+      ]
+    },
+    {
+      "t": [
+        3,
+        5.88
+      ],
+      "text": "Zuckerberg thừa nhận AI agent không tiến bộ nhanh",
+      "words": [
+        {
+          "t": [
+            3,
+            3.46
+          ],
+          "text": "Zuckerberg"
+        },
+        {
+          "t": [
+            3.46,
+            3.72
+          ],
+          "text": "thừa"
+        },
+        {
+          "t": [
+            3.72,
+            3.92
+          ],
+          "text": "nhận"
+        },
+        {
+          "t": [
+            3.92,
+            4.26
+          ],
+          "text": "AI"
+        },
+        {
+          "t": [
+            4.26,
+            4.68
+          ],
+          "text": "agent"
+        },
+        {
+          "t": [
+            4.68,
+            5.16
+          ],
+          "text": "không"
+        },
+        {
+          "t": [
+            5.16,
+            5.44
+          ],
+          "text": "tiến"
+        },
+        {
+          "t": [
+            5.44,
+            5.58
+          ],
+          "text": "bộ"
+        },
+        {
+          "t": [
+            5.58,
+            5.88
+          ],
+          "text": "nhanh"
+        }
+      ]
+    },
+    {
+      "t": [
+        5.88,
+        8.78
+      ],
+      "text": "như ông kỳ vọng. Sếp Meta nói vậy, bạn nghĩ ngành",
+      "words": [
+        {
+          "t": [
+            5.88,
+            5.94
+          ],
+          "text": "như"
+        },
+        {
+          "t": [
+            5.94,
+            6.08
+          ],
+          "text": "ông"
+        },
+        {
+          "t": [
+            6.08,
+            6.3
+          ],
+          "text": "kỳ"
+        },
+        {
+          "t": [
+            6.3,
+            7
+          ],
+          "text": "vọng."
+        },
+        {
+          "t": [
+            7,
+            7.22
+          ],
+          "text": "Sếp"
+        },
+        {
+          "t": [
+            7.22,
+            7.42
+          ],
+          "text": "Meta"
+        },
+        {
+          "t": [
+            7.42,
+            7.6
+          ],
+          "text": "nói"
+        },
+        {
+          "t": [
+            7.6,
+            7.76
+          ],
+          "text": "vậy,"
+        },
+        {
+          "t": [
+            7.76,
+            8.5
+          ],
+          "text": "bạn"
+        },
+        {
+          "t": [
+            8.5,
+            8.58
+          ],
+          "text": "nghĩ"
+        },
+        {
+          "t": [
+            8.58,
+            8.78
+          ],
+          "text": "ngành"
+        }
+      ]
+    },
+    {
+      "t": [
+        8.78,
+        11.94
+      ],
+      "text": "đang ở đâu. Jersey Mike's vừa IPO, bị chê thẳng",
+      "words": [
+        {
+          "t": [
+            8.78,
+            9.06
+          ],
+          "text": "đang"
+        },
+        {
+          "t": [
+            9.06,
+            9.2
+          ],
+          "text": "ở"
+        },
+        {
+          "t": [
+            9.2,
+            9.36
+          ],
+          "text": "đâu."
+        },
+        {
+          "t": [
+            9.36,
+            9.88
+          ],
+          "text": "Jersey"
+        },
+        {
+          "t": [
+            9.88,
+            9.98
+          ],
+          "text": "Mike's"
+        },
+        {
+          "t": [
+            9.98,
+            10.36
+          ],
+          "text": "vừa"
+        },
+        {
+          "t": [
+            10.36,
+            10.7
+          ],
+          "text": "IPO,"
+        },
+        {
+          "t": [
+            10.7,
+            11.1
+          ],
+          "text": "bị"
+        },
+        {
+          "t": [
+            11.1,
+            11.68
+          ],
+          "text": "chê"
+        },
+        {
+          "t": [
+            11.68,
+            11.94
+          ],
+          "text": "thẳng"
+        }
+      ]
+    },
+    {
+      "t": [
+        11.94,
+        14.74
+      ],
+      "text": "là lợi dụng hype AI để bơm giá cổ phiếu. Anthropic",
+      "words": [
+        {
+          "t": [
+            11.94,
+            12.22
+          ],
+          "text": "là"
+        },
+        {
+          "t": [
+            12.22,
+            12.38
+          ],
+          "text": "lợi"
+        },
+        {
+          "t": [
+            12.38,
+            12.52
+          ],
+          "text": "dụng"
+        },
+        {
+          "t": [
+            12.52,
+            12.76
+          ],
+          "text": "hype"
+        },
+        {
+          "t": [
+            12.76,
+            12.92
+          ],
+          "text": "AI"
+        },
+        {
+          "t": [
+            12.92,
+            13.3
+          ],
+          "text": "để"
+        },
+        {
+          "t": [
+            13.3,
+            13.7
+          ],
+          "text": "bơm"
+        },
+        {
+          "t": [
+            13.7,
+            14
+          ],
+          "text": "giá"
+        },
+        {
+          "t": [
+            14,
+            14.22
+          ],
+          "text": "cổ"
+        },
+        {
+          "t": [
+            14.22,
+            14.42
+          ],
+          "text": "phiếu."
+        },
+        {
+          "t": [
+            14.42,
+            14.74
+          ],
+          "text": "Anthropic"
+        }
+      ]
+    },
+    {
+      "t": [
+        14.74,
+        17.78
+      ],
+      "text": "tung Claude Sonnet 5, giá rẻ hơn hẳn, để",
+      "words": [
+        {
+          "t": [
+            14.74,
+            15.32
+          ],
+          "text": "tung"
+        },
+        {
+          "t": [
+            15.32,
+            15.68
+          ],
+          "text": "Claude"
+        },
+        {
+          "t": [
+            15.68,
+            16.02
+          ],
+          "text": "Sonnet"
+        },
+        {
+          "t": [
+            16.02,
+            16.34
+          ],
+          "text": "5,"
+        },
+        {
+          "t": [
+            16.34,
+            16.56
+          ],
+          "text": "giá"
+        },
+        {
+          "t": [
+            16.56,
+            17.2
+          ],
+          "text": "rẻ"
+        },
+        {
+          "t": [
+            17.2,
+            17.36
+          ],
+          "text": "hơn"
+        },
+        {
+          "t": [
+            17.36,
+            17.52
+          ],
+          "text": "hẳn,"
+        },
+        {
+          "t": [
+            17.52,
+            17.78
+          ],
+          "text": "để"
+        }
+      ]
+    },
+    {
+      "t": [
+        17.78,
+        20.86
+      ],
+      "text": "công ty dễ chạy AI agent. Nghe có",
+      "words": [
+        {
+          "t": [
+            17.78,
+            18.26
+          ],
+          "text": "công"
+        },
+        {
+          "t": [
+            18.26,
+            18.48
+          ],
+          "text": "ty"
+        },
+        {
+          "t": [
+            18.48,
+            18.64
+          ],
+          "text": "dễ"
+        },
+        {
+          "t": [
+            18.64,
+            19.14
+          ],
+          "text": "chạy"
+        },
+        {
+          "t": [
+            19.14,
+            19.44
+          ],
+          "text": "AI"
+        },
+        {
+          "t": [
+            19.44,
+            20.44
+          ],
+          "text": "agent."
+        },
+        {
+          "t": [
+            20.44,
+            20.68
+          ],
+          "text": "Nghe"
+        },
+        {
+          "t": [
+            20.68,
+            20.86
+          ],
+          "text": "có"
+        }
+      ]
+    },
+    {
+      "t": [
+        20.86,
+        23.6
+      ],
+      "text": "vẻ tốt. Thực chất đây là dấu hiệu cuộc đua chi phí",
+      "words": [
+        {
+          "t": [
+            20.86,
+            20.98
+          ],
+          "text": "vẻ"
+        },
+        {
+          "t": [
+            20.98,
+            21.76
+          ],
+          "text": "tốt."
+        },
+        {
+          "t": [
+            21.76,
+            21.84
+          ],
+          "text": "Thực"
+        },
+        {
+          "t": [
+            21.84,
+            22.12
+          ],
+          "text": "chất"
+        },
+        {
+          "t": [
+            22.12,
+            22.3
+          ],
+          "text": "đây"
+        },
+        {
+          "t": [
+            22.3,
+            22.48
+          ],
+          "text": "là"
+        },
+        {
+          "t": [
+            22.48,
+            22.68
+          ],
+          "text": "dấu"
+        },
+        {
+          "t": [
+            22.68,
+            22.8
+          ],
+          "text": "hiệu"
+        },
+        {
+          "t": [
+            22.8,
+            22.98
+          ],
+          "text": "cuộc"
+        },
+        {
+          "t": [
+            22.98,
+            23.22
+          ],
+          "text": "đua"
+        },
+        {
+          "t": [
+            23.22,
+            23.34
+          ],
+          "text": "chi"
+        },
+        {
+          "t": [
+            23.34,
+            23.6
+          ],
+          "text": "phí"
+        }
+      ]
+    },
+    {
+      "t": [
+        23.6,
+        25.86
+      ],
+      "text": "đang nóng đến nghẹt thở. Mình không nghĩ đây là",
+      "words": [
+        {
+          "t": [
+            23.6,
+            23.76
+          ],
+          "text": "đang"
+        },
+        {
+          "t": [
+            23.76,
+            24.06
+          ],
+          "text": "nóng"
+        },
+        {
+          "t": [
+            24.06,
+            24.1
+          ],
+          "text": "đến"
+        },
+        {
+          "t": [
+            24.1,
+            24.32
+          ],
+          "text": "nghẹt"
+        },
+        {
+          "t": [
+            24.32,
+            24.56
+          ],
+          "text": "thở."
+        },
+        {
+          "t": [
+            24.56,
+            25.16
+          ],
+          "text": "Mình"
+        },
+        {
+          "t": [
+            25.16,
+            25.32
+          ],
+          "text": "không"
+        },
+        {
+          "t": [
+            25.32,
+            25.48
+          ],
+          "text": "nghĩ"
+        },
+        {
+          "t": [
+            25.48,
+            25.68
+          ],
+          "text": "đây"
+        },
+        {
+          "t": [
+            25.68,
+            25.86
+          ],
+          "text": "là"
+        }
+      ]
+    },
+    {
+      "t": [
+        25.86,
+        28.22
+      ],
+      "text": "lúc AI hết thời. Đây là lúc thị trường bắt các",
+      "words": [
+        {
+          "t": [
+            25.86,
+            26.06
+          ],
+          "text": "lúc"
+        },
+        {
+          "t": [
+            26.06,
+            26.26
+          ],
+          "text": "AI"
+        },
+        {
+          "t": [
+            26.26,
+            26.58
+          ],
+          "text": "hết"
+        },
+        {
+          "t": [
+            26.58,
+            27.08
+          ],
+          "text": "thời."
+        },
+        {
+          "t": [
+            27.08,
+            27.2
+          ],
+          "text": "Đây"
+        },
+        {
+          "t": [
+            27.2,
+            27.34
+          ],
+          "text": "là"
+        },
+        {
+          "t": [
+            27.34,
+            27.5
+          ],
+          "text": "lúc"
+        },
+        {
+          "t": [
+            27.5,
+            27.64
+          ],
+          "text": "thị"
+        },
+        {
+          "t": [
+            27.64,
+            27.88
+          ],
+          "text": "trường"
+        },
+        {
+          "t": [
+            27.88,
+            28.1
+          ],
+          "text": "bắt"
+        },
+        {
+          "t": [
+            28.1,
+            28.22
+          ],
+          "text": "các"
+        }
+      ]
+    },
+    {
+      "t": [
+        28.22,
+        31.16
+      ],
+      "text": "công ty AI ngừng bán giấc mơ, chứng minh giá trị",
+      "words": [
+        {
+          "t": [
+            28.22,
+            28.42
+          ],
+          "text": "công"
+        },
+        {
+          "t": [
+            28.42,
+            28.62
+          ],
+          "text": "ty"
+        },
+        {
+          "t": [
+            28.62,
+            29.06
+          ],
+          "text": "AI"
+        },
+        {
+          "t": [
+            29.06,
+            29.38
+          ],
+          "text": "ngừng"
+        },
+        {
+          "t": [
+            29.38,
+            29.62
+          ],
+          "text": "bán"
+        },
+        {
+          "t": [
+            29.62,
+            29.76
+          ],
+          "text": "giấc"
+        },
+        {
+          "t": [
+            29.76,
+            30.42
+          ],
+          "text": "mơ,"
+        },
+        {
+          "t": [
+            30.42,
+            30.52
+          ],
+          "text": "chứng"
+        },
+        {
+          "t": [
+            30.52,
+            30.78
+          ],
+          "text": "minh"
+        },
+        {
+          "t": [
+            30.78,
+            30.96
+          ],
+          "text": "giá"
+        },
+        {
+          "t": [
+            30.96,
+            31.16
+          ],
+          "text": "trị"
+        }
+      ]
+    },
+    {
+      "t": [
+        31.16,
+        34.34
+      ],
+      "text": "thật. Bạn nghĩ sao về vấn đề AI hiện tại,",
+      "words": [
+        {
+          "t": [
+            31.16,
+            32.06
+          ],
+          "text": "thật."
+        },
+        {
+          "t": [
+            32.06,
+            32.24
+          ],
+          "text": "Bạn"
+        },
+        {
+          "t": [
+            32.24,
+            32.38
+          ],
+          "text": "nghĩ"
+        },
+        {
+          "t": [
+            32.38,
+            32.62
+          ],
+          "text": "sao"
+        },
+        {
+          "t": [
+            32.62,
+            32.8
+          ],
+          "text": "về"
+        },
+        {
+          "t": [
+            32.8,
+            32.98
+          ],
+          "text": "vấn"
+        },
+        {
+          "t": [
+            32.98,
+            33.16
+          ],
+          "text": "đề"
+        },
+        {
+          "t": [
+            33.16,
+            33.48
+          ],
+          "text": "AI"
+        },
+        {
+          "t": [
+            33.48,
+            33.74
+          ],
+          "text": "hiện"
+        },
+        {
+          "t": [
+            33.74,
+            34.34
+          ],
+          "text": "tại,"
+        }
+      ]
+    },
+    {
+      "t": [
+        34.34,
+        35.86
+      ],
+      "text": "hãy comment ý kiến của bạn nào.",
+      "words": [
+        {
+          "t": [
+            34.34,
+            34.42
+          ],
+          "text": "hãy"
+        },
+        {
+          "t": [
+            34.42,
+            34.58
+          ],
+          "text": "comment"
+        },
+        {
+          "t": [
+            34.58,
+            34.74
+          ],
+          "text": "ý"
+        },
+        {
+          "t": [
+            34.74,
+            34.98
+          ],
+          "text": "kiến"
+        },
+        {
+          "t": [
+            34.98,
+            35.16
+          ],
+          "text": "của"
+        },
+        {
+          "t": [
+            35.16,
+            35.3
+          ],
+          "text": "bạn"
+        },
+        {
+          "t": [
+            35.3,
+            35.86
+          ],
+          "text": "nào."
+        }
+      ]
+    }
+  ],
+  "duration_sec": 43.348,
+  "title": "AI Đang Hạ Nhiệt: 5 Tín Hiệu Không Thể Bỏ Qua",
+  "mode": "informative",
+  "template": "stickman",
+  "narrative": "Điểm lại loạt tin AI trong tuần cho thấy ngành đang chuyển từ giai đoạn 'hype' sang giai đoạn phải chứng minh giá trị thật, qua 4 tín hiệu: Zuckerberg thừa nhận agent AI chậm tiến bộ, IPO Jersey Mike's bị chê ăn theo hype, Anthropic hạ giá Claude Sonnet 5 để cạnh tranh, và Alibaba cấm nhân viên dùng Claude Code.",
+  "voiceover_vn": "AI đang bị chính người tạo ra nó vạch trần.\nMark Zuckerberg thừa nhận AI agent không tiến bộ nhanh như ông kỳ vọng.\nSếp Meta nói vậy, bạn nghĩ ngành đang ở đâu.\nJersey Mike's vừa IPO, bị chê thẳng là lợi dụng hype AI để bơm giá cổ phiếu.\nAnthropic tung Claude Sonnet 5, giá rẻ hơn hẳn, để công ty dễ chạy AI agent.\nNghe có vẻ tốt.\nThực chất đây là dấu hiệu cuộc đua chi phí đang nóng đến nghẹt thở.\nMình không nghĩ đây là lúc AI hết thời.\nĐây là lúc thị trường bắt các công ty AI ngừng bán giấc mơ, chứng minh giá trị thật.\n\nBạn nghĩ sao về vấn đề AI hiện tại, hãy comment ý kiến của bạn nào.",
+  "hook": {
+    "headline": "AI đang hạ nhiệt?",
+    "subhead": "5 tín hiệu tuần này bạn nên biết",
+    "duration": 4
+  },
+  "sections": [
+    {
+      "number": "01",
+      "title": "Sếp lớn cũng thừa nhận",
+      "bullets": [
+        "Zuckerberg: AI agent chưa tiến bộ nhanh như kỳ vọng",
+        "CEO Meta cũng không giấu được sự chững lại"
+      ],
+      "duration": 10
+    },
+    {
+      "number": "02",
+      "title": "IPO ăn theo hype AI",
+      "bullets": [
+        "Jersey Mike's IPO bị xem là ví dụ hype AI bị lạm dụng",
+        "Giá trị bị đẩy lên nhờ câu chuyện AI, không phải thực lực"
+      ],
+      "duration": 10
+    },
+    {
+      "number": "03",
+      "title": "Cuộc đua giảm giá",
+      "bullets": [
+        "Anthropic ra Claude Sonnet 5, giá rẻ hơn để chạy agent",
+        "Dấu hiệu các hãng AI phải cạnh tranh bằng chi phí"
+      ],
+      "duration": 10
+    },
+    {
+      "number": "04",
+      "title": "Nội bộ cũng dè chừng",
+      "bullets": [
+        "Alibaba cấm nhân viên dùng Claude Code",
+        "Căng thẳng cạnh tranh ngay trong ngành công nghệ"
+      ],
+      "duration": 8
+    }
+  ],
+  "recap": {
+    "title": "Hype hạ, giá trị thật lên ngôi",
+    "duration": 6
+  },
+  "cta_text": "Bạn đang nghe từ Work Zone AI, đơn vị tư vấn và triển khai AI cho doanh nghiệp",
+  "cta_subtext": "Nhắn tin ngay để được tư vấn",
+  "aspect": "9:16",
+  "format": "short",
+  "platform": "tiktok",
+  "style_id": "sty_robot_dark",
+  "auto": true,
+  "status": "draft",
+  "source": "auto: Tin công nghệ AI",
+  "created_at": "2026-07-05",
+  "cta_id": "cta_002",
+  "cta_audio_path": "audio/cta_cta_002.mp3",
+  "brand_text": null,
+  "brand_logo": "images/brand/cta_002_1783172864071.png",
+  "voice": "Vietnamese_Serene_Man",
+  "cta_duration": 7.492,
+  "tts_sig": "Vietnamese_Serene_Man:z2nrg0",
+  "scenes": [
+    {
+      "prompt": "Nhân vật cầm micro đứng trước biển hiệu Meta, biểu cảm sốc, tay chỉ vào dòng chữ \"AI agent chậm tiến bộ\" bay ra từ màn hình vỡ.",
+      "kicker": "Chính người tạo vạch trần AI",
+      "fx": "shake",
+      "keywords": [
+        "AI agent"
+      ],
+      "t": [
+        0,
+        5.88
+      ],
+      "image": "images/wz_tiktok_941/scene_1_mr801eks.png"
+    },
+    {
+      "prompt": "Nhân vật gãi đầu suy nghĩ, phía sau là đường biểu đồ đi ngang lửng lơ, biểu cảm nghi ngờ.",
+      "t": [
+        5.88,
+        8.78
+      ],
+      "image": "images/wz_tiktok_941/scene_2_mr801eks.png"
+    },
+    {
+      "prompt": "Nhân vật chỉ tay mỉa mai vào biển hiệu \"Jersey Mike's IPO\" dựng trên sàn chứng khoán mini.",
+      "kicker": "Jersey Mike's IPO",
+      "fx": "pop",
+      "keywords": [
+        "IPO"
+      ],
+      "t": [
+        8.78,
+        11.94
+      ],
+      "image": "images/wz_tiktok_941/scene_3_mr801eks.png"
+    },
+    {
+      "prompt": "Nhân vật đứng giữa mũi tên cổ phiếu bơm ảo lên cao và logo \"Claude Sonnet 5\" giá rẻ phát sáng bên cạnh.",
+      "kicker": "Bơm giá bằng hype AI",
+      "fx": "sparkle",
+      "keywords": [
+        "Claude Sonnet 5"
+      ],
+      "t": [
+        11.94,
+        17.78
+      ],
+      "image": "images/wz_tiktok_941/scene_4_mr801eks.png"
+    },
+    {
+      "prompt": "Nhân vật cười gượng cầm tấm biểu đồ giá giảm, phía sau có đồng hồ đếm ngược căng thẳng.",
+      "kicker": "Cuộc đua chi phí AI",
+      "keywords": [
+        "chi phí"
+      ],
+      "t": [
+        17.78,
+        23.6
+      ],
+      "image": "images/wz_tiktok_941/scene_5_mr801eks.png"
+    },
+    {
+      "prompt": "Nhân vật lau mồ hôi, xung quanh có vài ngọn lửa nhỏ minh họa sự nóng bức, biểu cảm căng thẳng.",
+      "fx": "shake",
+      "t": [
+        23.6,
+        25.86
+      ],
+      "image": "images/wz_tiktok_941/scene_6_mr801eks.png"
+    },
+    {
+      "prompt": "Nhân vật tự tin gạch chéo lên bong bóng giấc mơ bay lơ lửng, tay cầm biểu tượng ngôi sao \"giá trị thật\" phát sáng.",
+      "kicker": "Ngừng bán giấc mơ",
+      "fx": "pop",
+      "keywords": [
+        "giá trị thật"
+      ],
+      "t": [
+        25.86,
+        31.16
+      ],
+      "image": "images/wz_tiktok_941/scene_7_mr801eks.png"
+    },
+    {
+      "prompt": "Nhân vật quay ra phía khán giả, tay chỉ về phía màn hình, dấu chấm hỏi lớn bay lượn quanh đầu.",
+      "fx": "sparkle",
+      "t": [
+        31.16,
+        34.34
+      ],
+      "image": "images/wz_tiktok_941/scene_8_mr801eks.png"
+    },
+    {
+      "prompt": "Nhân vật vẫy tay mời gọi, khung bình luận cách điệu cùng biểu tượng bàn phím hiện lên bên cạnh.",
+      "kicker": "Comment ý kiến của bạn",
+      "fx": "pop",
+      "t": [
+        34.34,
+        35.86
+      ],
+      "image": "images/wz_tiktok_941/scene_9_mr801eks.png"
+    }
+  ],
+  "keywords_on": false,
+  "kickers_on": false,
+  "social": {
+    "title": "AI Đang Hạ Nhiệt: 5 Tín Hiệu Không Thể Bỏ Qua",
+    "description": "Zuckerberg thừa nhận AI agent chậm hơn kỳ vọng, Anthropic hạ giá Claude, cổ phiếu ăn theo hype AI bị vạch trần. Thị trường đang buộc AI chứng minh giá trị thật chứ không phải bán giấc mơ. Bạn nghĩ AI đang hết thời hay sắp bùng nổ, comment ngay quan điểm của bạn.",
+    "hashtags": [
+      "#AI",
+      "#trituenhantao",
+      "#doanhnghiep",
+      "#tudonghoa",
+      "#workzone",
+      "#congnghe",
+      "#Anthropic",
+      "#Claude",
+      "#chuyendoiso",
+      "#AIagent",
+      "#startup",
+      "#kinhdoanh"
+    ],
+    "keywords": [
+      "AI hạ nhiệt",
+      "Zuckerberg AI agent",
+      "Anthropic Claude Sonnet 5",
+      "Jersey Mike's IPO",
+      "cổ phiếu AI hype",
+      "chi phí AI",
+      "doanh nghiệp ứng dụng AI",
+      "Work Zone AI"
+    ]
+  }
+}

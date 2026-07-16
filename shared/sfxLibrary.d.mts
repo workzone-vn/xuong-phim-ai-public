@@ -1,0 +1,11 @@
+type SfxEntry = { file: string; label: string };
+export const SFX_LIBRARY: { transition: SfxEntry[]; impact: SfxEntry[] };
+export const DEFAULT_TRANSITION: string;
+export const DEFAULT_IMPACT: string;
+export const VARIED_TRANSITION: string;
+export const NO_TRANSITION: string;
+export const VARIED_SET: string[];
+export function transitionFileAt(sfxTransition: string | undefined, i: number): string | null;
+export const SFX_FILES: string[];
+export function isTransition(file: string): boolean;
+export function isImpact(file: string): boolean;

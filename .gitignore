@@ -1,0 +1,16 @@
+node_modules/
+out/
+public/audio/
+public/images/
+public/music/uploads/
+.venv/
+.env
+*.log
+.DS_Store
+dist/
+web/dist/
+
+# runtime state (auto-seeded)
+data/*.json
+gui/
+out/

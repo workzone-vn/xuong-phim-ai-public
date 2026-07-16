@@ -1,0 +1,133 @@
+:root[data-theme="dark"] {
+  --wz-canvas: #121212;
+  --wz-surface-soft: #161618;
+  --wz-surface-card: #1c1c1e;
+  --wz-surface-cream-strong: #2a2a2c;
+  --wz-surface-dark: #000;
+  --wz-surface-dark-elevated: #242426;
+  --wz-surface-dark-soft: #000;
+  --wz-hairline: #2f2f2f;
+  --wz-hairline-soft: #262628;
+  --wz-ink: #fff;
+  --wz-body-strong: rgba(255, 255, 255, 0.92);
+  --wz-body: rgba(255, 255, 255, 0.74);
+  --wz-muted: rgba(255, 255, 255, 0.58);
+  --wz-muted-soft: rgba(255, 255, 255, 0.42);
+  --wz-primary: #fe2c55;
+  --wz-primary-active: #c71840;
+  --wz-success: #2dd284;
+  --wz-accent-teal: #25f4ee;
+  --wz-accent-amber: #ffb332;
+  --wz-error: #c64545;
+  --wz-font-display: "Cormorant Garamond", "Tiempos Headline", Garamond, "Times New Roman", serif;
+  --wz-font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --wz-font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: #0a0a0a;
+  font-family: var(--wz-font-body);
+  min-height: 100vh;
+  color: var(--wz-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+textarea,
+input,
+select,
+button {
+  font-family: var(--wz-font-body);
+}
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a3a3c;
+  border-radius: 9999px;
+  border: 3px solid transparent;
+  background-clip: content-box;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@keyframes wzeq {
+  0%,
+  100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+@keyframes wzspin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes wzup {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes wzpulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes wzfade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.wz-win {
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.04);
+}
+
+/* placeholder focus helper for inline-edit inputs */
+.wz-inline-input {
+  border: none;
+  border-bottom: 1px dashed var(--wz-hairline);
+  background: transparent;
+  outline: none;
+  color: var(--wz-ink);
+}
+.wz-inline-input:focus {
+  border-bottom: 1px solid var(--wz-primary);
+}
+input::placeholder,
+textarea::placeholder {
+  color: var(--wz-muted-soft);
+}
+button {
+  cursor: pointer;
+}
+
+/* Ken Burns nhẹ cho tile ảnh tĩnh trong storyboard — đồng bộ cảm giác "sống" với tile video.
+   alternate để lặp không giật; mỗi tile lệch pha qua animation-delay âm. */
+@keyframes wzkb {
+  from { transform: scale(1.05) translateX(-1%); }
+  to   { transform: scale(1.14) translateX(1%); }
+}

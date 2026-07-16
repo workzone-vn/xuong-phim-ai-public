@@ -1,0 +1,41 @@
+{
+  "id": "wz_tiktok_943",
+  "captions": [],
+  "duration_sec": 1,
+  "title": "Video mới",
+  "template": "stickman",
+  "mode": "ad",
+  "voiceover_vn": "",
+  "voice": "Vietnamese_Serene_Man",
+  "aspect": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "music_path": null,
+  "music_volume": 0.12,
+  "cta_id": "cta_002",
+  "cta_text": "Bạn đang nghe từ Work Zone AI, đơn vị tư vấn và triển khai AI cho doanh nghiệp",
+  "cta_subtext": "Nhắn tin ngay để được tư vấn",
+  "cta_audio_path": "audio/cta_cta_002.mp3",
+  "brand_text": null,
+  "brand_logo": "images/brand/cta_002_1783172864071.png",
+  "sfx_mode": "off",
+  "sfx_volume": 0.5,
+  "sfx_transition": "sfx/whoosh-soft.mp3",
+  "sfx_impact": "sfx/ding.mp3",
+  "stickers_on": true,
+  "scenes": [
+    {
+      "prompt": "nhân vật giới thiệu chủ đề: Video mới",
+      "kicker": "Mở đầu"
+    },
+    {
+      "prompt": "nhân vật gặp vấn đề, bối rối",
+      "kicker": "Vấn đề"
+    },
+    {
+      "prompt": "nhân vật vui mừng khi tìm ra giải pháp",
+      "kicker": "Giải pháp"
+    }
+  ]
+}
